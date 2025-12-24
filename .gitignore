@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Data + trained model
+steady_state_data.csv
+steady_state_model.pkl
+
+# OS
+.DS_Store
